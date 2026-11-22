@@ -1128,6 +1128,15 @@
             },
             {
                 "when": {
+                    "text": "Charm Upgrade"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "tardis:item/circuit/charm"
+                }
+            },
+            {
+                "when": {
                     "text": "Conversion Upgrade"
                 },
                 "model": {

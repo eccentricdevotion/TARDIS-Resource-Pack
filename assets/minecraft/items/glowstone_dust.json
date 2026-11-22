@@ -625,6 +625,20 @@
                     "type": "minecraft:model",
                     "model": "tardis:item/circuit/gallifrey"
                 }
+            },
+            {
+                "when": {
+                    "floats": [
+                        131
+                    ],
+                    "strings": [
+                        "Charm Circuit"
+                    ]
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "tardis:item/circuit/charm"
+                }
             }
         ]
     }
