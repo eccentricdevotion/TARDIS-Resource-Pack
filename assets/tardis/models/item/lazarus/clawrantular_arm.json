@@ -2,8 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "tardis:item/monster/clawrentular/arm",
-		"particle": "tardis:item/monster/clawrentular/arm"
+		"0": "tardis:item/monster/clawrantular/arm",
+		"particle": "tardis:item/monster/clawrantular/arm"
 	},
 	"elements": [
 		{

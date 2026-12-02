@@ -2,12 +2,12 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "tardis:clawrentular"
+        "texture": "tardis:clawrantular"
       }
     ],
     "humanoid_leggings": [
       {
-        "texture": "tardis:clawrentular"
+        "texture": "tardis:clawrantular"
       }
     ]
   }
