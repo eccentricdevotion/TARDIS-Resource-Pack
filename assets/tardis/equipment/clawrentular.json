@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tardis:clawrentular"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tardis:clawrentular"
+      }
+    ]
+  }
+}
