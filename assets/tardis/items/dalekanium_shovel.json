@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:item/dalekanium_shovel"
+    "model": "tardis:item/dalekanium/dalekanium_shovel"
   }
 }
