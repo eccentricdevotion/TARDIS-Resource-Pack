@@ -85,6 +85,17 @@
                     "type": "minecraft:model",
                     "model": "tardis:item/gui/bucket/remove"
                 }
+            },
+            {
+                "when": {
+                    "color": "white",
+                    "text": "Blaster Battery",
+                    "italic": false
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "tardis:item/tardis/blaster_battery"
+                }
             }
         ]
     }
