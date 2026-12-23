@@ -2,7 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "tardis:item/sonic/sonic_blaster"
+		"1": "tardis:item/sonic/sonic_blaster",
+		"particle": "tardis:item/sonic/sonic_blaster"
 	},
 	"elements": [
 		{
