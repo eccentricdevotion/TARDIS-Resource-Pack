@@ -639,6 +639,20 @@
                     "type": "minecraft:model",
                     "model": "tardis:item/circuit/charm"
                 }
+            },
+            {
+                "when": {
+                    "floats": [
+                        132
+                    ],
+                    "strings": [
+                        "Transmat Circuit"
+                    ]
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "tardis:item/circuit/transmat"
+                }
             }
         ]
     }

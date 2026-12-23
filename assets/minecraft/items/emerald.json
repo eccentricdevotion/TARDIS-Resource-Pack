@@ -16,6 +16,17 @@
                     "type": "minecraft:model",
                     "model": "tardis:item/gui/particle/colour"
                 }
+            },
+            {
+                "when": {
+                    "color": "white",
+                    "text": "Hazandra",
+                    "italic": false
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "tardis:item/tardis/hazandra"
+                }
             }
         ]
     }
