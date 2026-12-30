@@ -172,7 +172,7 @@
             },
             {
                 "when": {
-                    "text": "Check Out Selected Program"
+                    "text": "Check out selected program"
                 },
                 "model": {
                     "type": "minecraft:model",
@@ -496,7 +496,7 @@
             },
             {
                 "when": {
-                    "text": "Load Selected Program In Editor"
+                    "text": "Load selected program in editor"
                 },
                 "model": {
                     "type": "minecraft:model",
