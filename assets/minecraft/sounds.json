@@ -1,97 +1,83 @@
 {
    "tardis_takeoff":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_takeoff"
       ],
       "subtitle":"TARDIS takes off"
    },
    "tardis_takeoff_fast":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_takeoff_fast"
       ],
       "subtitle":"TARDIS takes off"
    },
    "tardis_takeoff_faster":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_takeoff_faster"
       ],
       "subtitle":"TARDIS takes off"
    },
    "tardis_takeoff_rapid":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_takeoff_rapid"
       ],
       "subtitle":"TARDIS takes off"
    },
    "tardis_takeoff_warp":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_takeoff_warp"
       ],
       "subtitle":"TARDIS takes off"
    },
    "tardis_land":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_land"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_land_fast":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_land_fast"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_land_faster":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_land_faster"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_land_rapid":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_land_rapid"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_land_warp":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_land_warp"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_emergency_land":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_emergency_land"
       ],
       "subtitle":"TARDIS lands"
    },
    "tardis_lock":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_remote"
       ],
       "subtitle":"Remote chirps"
    },
    "tardis_hide":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_hide"
       ],
       "subtitle":"TARDIS hides"
    },
    "tardis_rebuild":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_rebuild"
       ],
@@ -258,77 +244,66 @@
       "subtitle":"TARDIS hums"
    },
    "sonic_screwdriver":{
-      "category":"master",
       "sounds":[
          "tardis:sonic_screwdriver"
       ],
       "subtitle":"Screwdriver whirrs"
    },
    "sonic_medium":{
-      "category":"master",
       "sounds":[
          "tardis:sonic_screwdriver_medium"
       ],
       "subtitle":"Screwdriver whirrs"
    },
    "sonic_short":{
-      "category":"master",
       "sounds":[
          "tardis:sonic_screwdriver_short"
       ],
       "subtitle":"Screwdriver whirrs"
    },
    "police_box_open":{
-      "category":"master",
       "sounds":[
          "tardis:police_box_open"
       ],
       "subtitle":"Door creaks"
    },
    "police_box_close":{
-      "category":"master",
       "sounds":[
          "tardis:police_box_close"
       ],
       "subtitle":"Door closes"
    },
    "tardis_door_open":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_door_open"
       ],
       "subtitle":"Door opens"
    },
    "tardis_door_close":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_door_close"
       ],
       "subtitle":"Door closes"
    },
    "pandorica_close":{
-      "category":"master",
       "sounds":[
          "tardis:pandorica"
       ],
       "subtitle":"Pandorica closes"
    },
    "pandorica_open":{
-      "category":"master",
       "sounds":[
          "tardis:pandorica"
       ],
       "subtitle":"Pandorica opens"
    },
    "sidrat_close":{
-      "category":"master",
       "sounds":[
          "tardis:sidrat_close"
       ],
       "subtitle":"SIDRAT closes"
    },
    "sidrat_open":{
-      "category":"master",
       "sounds":[
          "tardis:sidrat_open"
       ],
@@ -342,132 +317,113 @@
       "subtitle":"Door opens"
    },
    "tardis_handbrake_engage":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_handbrake_engage"
       ],
       "subtitle":"Handbrake engages"
    },
    "tardis_handbrake_release":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_handbrake_release"
       ],
       "subtitle":"Handbrake releases"
    },
    "tardis_cloister_bell":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_cloister_bell"
       ],
       "subtitle":"Cloister bell tolls"
    },
    "cloister_bell":{
-      "category":"master",
       "sounds":[
          "tardis:cloister_bell"
       ],
       "subtitle":"Cloister bell tolls"
    },
    "tardis_scanner":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_scanner"
       ],
       "subtitle":"Scanner blips"
    },
    "tardis_malfunction":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_malfunction"
       ],
       "subtitle":"Engines stall"
    },
    "tardis_malfunction_takeoff":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_malfunction_takeoff"
       ],
       "subtitle":"Engines stall"
    },
    "tardis_enter":{
-      "category":"master",
       "sounds":[
          "tardis:tardis_enter"
       ]
    },
    "lazarus_machine":{
-      "category":"master",
       "sounds":[
          "tardis:lazarus_machine"
       ],
       "subtitle":"Machine whirrs"
    },
    "interior_flight":{
-      "category":"master",
       "sounds":[
          "tardis:interior_flight"
       ],
       "subtitle":"TARDIS hums"
    },
    "time_rotor":{
-      "category":"master",
       "sounds":[
          "tardis:time_rotor"
       ],
       "subtitle":"TARDIS vworps"
    },
     "time_rotor_flying": {
-        "category": "master",
         "sounds": [
             "tardis:time_rotor_flying"
         ],
         "subtitle": "TARDIS vworps"
    },
    "power_up":{
-      "category":"master",
       "sounds":[
          "tardis:power_up"
       ],
       "subtitle":"TARDIS powers up"
    },
    "power_down":{
-      "category":"master",
       "sounds":[
          "tardis:power_down"
       ],
       "subtitle":"TARDIS powers down"
    },
    "artron_furnace":{
-      "category":"master",
       "sounds":[
          "tardis:artron_furnace"
       ],
       "subtitle":"Artron furnace crackles"
    },
    "junk_takeoff":{
-      "category":"master",
       "sounds":[
          "tardis:junk_takeoff"
       ],
       "subtitle":"TARDIS takes off"
    },
    "junk_land":{
-      "category":"master",
       "sounds":[
          "tardis:junk_land"
       ],
       "subtitle":"TARDIS lands"
    },
    "junk_arc":{
-      "category":"master",
       "sounds":[
          "tardis:junk_arc"
       ],
       "subtitle":"Energy crackles"
    },
    "empty_child":{
-      "category":"hostile",
       "sounds":[
          "tardis:empty_child_mummy",
          "tardis:empty_child_scared"
@@ -484,7 +440,6 @@
       "subtitle":"Clockwork Droid ticks"
    },
    "cyberman":{
-      "category":"hostile",
       "sounds":[
          "tardis:cyberman_become",
          "tardis:cyberman_citizen",
@@ -493,7 +448,6 @@
       "subtitle":"Cyberman speaks"
    },
    "dalek":{
-      "category":"hostile",
       "sounds":[
          "tardis:dalek_beginning",
          "tardis:dalek_destroy",
@@ -506,14 +460,12 @@
       "subtitle":"Dalek shouts"
    },
    "dalek_hit":{
-      "category":"master",
       "sounds":[
          "tardis:dalek_hit"
       ],
       "subtitle":"Metal clangs"
    },
    "dalek_sec":{
-      "category":"neutral",
       "sounds":[
          "tardis:dalek_sec_everything",
          "tardis:dalek_sec_form",
@@ -524,7 +476,6 @@
       "subtitle":"Dalek Sec speaks"
    },
    "davros":{
-      "category":"neutral",
       "sounds":[
          "tardis:davros_welcome",
          "tardis:davros_action",
@@ -536,21 +487,18 @@
       "subtitle":"Davros speaks"
    },
    "hath":{
-      "category":"neutral",
       "sounds":[
          "tardis:hath"
       ],
       "subtitle":"Hath bubbles"
    },
    "headless_monk":{
-      "category":"neutral",
       "sounds":[
          "tardis:headless_monk"
       ],
       "subtitle":"Headless Monk prays"
    },
    "heavenly_host":{
-      "category":"hostile",
       "sounds":[
          "tardis:host_information",
          "tardis:host_kill"
@@ -558,7 +506,6 @@
       "subtitle":"Heavenly Host speaks"
    },
    "nimon":{
-      "category":"hostile",
       "sounds":[
          "tardis:nimon_die",
          "tardis:nimon_liar"
@@ -566,7 +513,6 @@
       "subtitle":"Nimon speaks"
    },
    "omega":{
-      "category":"hostile",
       "sounds":[
          "tardis:omega_can",
          "tardis:omega_fear",
@@ -576,7 +522,6 @@
       "subtitle":"Slitheen farts"
    },
    "sea_devil":{
-      "category":"hostile",
       "sounds":[
          "tardis:sea_devil_parasite",
          "tardis:sea_devil_no_mercy",
@@ -586,7 +531,6 @@
       "subtitle":"Silent rasps"
    },
    "silence":{
-      "category":"hostile",
       "sounds":[
          "tardis:silence",
          "tardis:silent_rattle"
@@ -594,7 +538,6 @@
       "subtitle":"Silent rasps"
    },
    "slitheen":{
-      "category":"hostile",
       "sounds":[
          "tardis:slitheen_fart_1",
          "tardis:slitheen_fart_2",
@@ -604,7 +547,6 @@
       "subtitle":"Slitheen farts"
    },
    "sontaran":{
-      "category":"hostile",
       "sounds":[
          "tardis:sontaran_too_easy",
          "tardis:sontaran_sontar_ha",
@@ -613,7 +555,6 @@
       "subtitle":"Sontaran shouts"
    },
    "strax":{
-      "category":"neutral",
       "sounds":[
          "tardis:strax_apathy_1",
          "tardis:strax_apathy_2",
@@ -622,14 +563,12 @@
       "subtitle":"Strax complains"
    },
    "milk":{
-      "category":"neutral",
       "sounds":[
          "tardis:strax_lactic"
       ],
       "subtitle":"Strax speaks"
    },
    "sutekh":{
-      "category":"hostile",
       "sounds":[
          "tardis:sutekh_angels",
          "tardis:sutekh_blessed",
@@ -639,21 +578,18 @@
       "subtitle":"Slitheen farts"
    },
    "vashta":{
-      "category":"hostile",
       "sounds":[
          "tardis:vashta_nerada_lights"
       ],
       "subtitle":"Hey, who turned out the lights?"
    },
    "blink":{
-      "category":"voice",
       "sounds":[
          "tardis:blink"
       ],
       "subtitle":"Don't blink!"
    },
    "k9":{
-      "category":"neutral",
       "sounds":[
          "tardis:k9_affirmative",
          "tardis:k9_available_data",
@@ -671,7 +607,6 @@
       "subtitle":"K9 speaks"
    },
    "ood":{
-      "category":"neutral",
       "sounds":[
          "tardis:ood_circle",
          "tardis:ood_feed",
@@ -683,7 +618,6 @@
       "subtitle":"Ood speaks"
    },
    "silurian":{
-      "category":"hostile",
       "sounds":[
          "tardis:silurian_cages",
          "tardis:silurian_come_here",
@@ -696,7 +630,6 @@
       "subtitle":"Silurian shouts"
    },
    "judoon":{
-      "category":"neutral",
       "sounds":[
          "tardis:judoon_catalogued",
          "tardis:judoon_execution",
@@ -705,14 +638,12 @@
       "subtitle":"Judoon shouts"
    },
    "judoon_fire":{
-      "category":"hostile",
       "sounds":[
          "tardis:judoon_fire"
       ],
       "subtitle":"Laser fires"
    },
    "racnoss":{
-      "category":"hostile",
       "sounds":[
          "tardis:racnoss_couple",
          "tardis:racnoss_empress",
@@ -743,21 +674,18 @@
       "subtitle":"Sycorax bellows"
    },
    "toclafane":{
-      "category":"hostile",
       "sounds":[
          "tardis:toclafane"
       ],
       "subtitle":"Toclafane blades unsheath"
    },
    "warrior":{
-      "category":"hostile",
       "sounds":[
          "tardis:ice_warrior_skaldak"
       ],
       "subtitle":"Ice Warrior speaks"
    },
    "zygon":{
-      "category":"hostile",
       "sounds":[
          "tardis:zygon_command",
          "tardis:zygon_duplicates",
@@ -768,7 +696,6 @@
       "subtitle":"Zygon snarls"
    },
    "handles":{
-      "category":"voice",
       "sounds":[
          "tardis:handles_affirmative",
          "tardis:handles_attention",
@@ -785,7 +712,6 @@
       "subtitle":"Handles speaks"
    },
    "handles_reminder":{
-      "category":"voice",
       "sounds":[
          "tardis:handles_information",
          "tardis:handles_reminder"
@@ -793,63 +719,54 @@
       "subtitle":"Handles informs"
    },
    "handles_scanner":{
-      "category":"voice",
       "sounds":[
          "tardis:handles_scanner"
       ],
       "subtitle":"Handles scans"
    },
    "handles_confirmed":{
-      "category":"voice",
       "sounds":[
          "tardis:handles_confirmed"
       ],
       "subtitle":"Handles confirms"
    },
    "tardis_force_field":{
-      "category":"master",
       "sounds":[
          "tardis:force_field"
       ],
       "subtitle":"Force field whirrs"
    },
    "tardis_force_field_up":{
-      "category":"master",
       "sounds":[
          "tardis:force_field_up"
       ],
       "subtitle":"Force field raises"
    },
    "tardis_force_field_down":{
-      "category":"master",
       "sounds":[
          "tardis:force_field_down"
       ],
       "subtitle":"Force field lowers"
    },
     "theme_63": {
-        "category": "music",
         "sounds": [
             "tardis:theme_63"
         ],
         "subtitle": "Doctor Who Theme 1963-1969"
     },
     "theme_05": {
-        "category": "music",
         "sounds": [
             "tardis:theme_05"
         ],
         "subtitle": "Doctor Who Theme 2005"
     },
     "theme_20": {
-        "category": "music",
         "sounds": [
             "tardis:theme_20"
         ],
         "subtitle": "Doctor Who Theme 2020-?"
     },
     "theme": {
-        "category": "music",
         "sounds": [
             "tardis:theme_63",
             "tardis:theme_05",
@@ -858,28 +775,24 @@
         "subtitle": "Doctor Who Theme"
     },
     "differentiator_on": {
-        "category": "master",
         "sounds": [
             "tardis:relativity_differentiator_on"
         ],
         "subtitle": "Relativity Differentiator bleeps on"
     },
     "differentiator_off": {
-        "category": "master",
         "sounds": [
             "tardis:relativity_differentiator_off"
         ],
         "subtitle": "Relativity Differentiator bleeps off"
     },
     "charge_done": {
-        "category": "master",
         "sounds": [
             "tardis:charge_done"
         ],
         "subtitle": "Sonic finishes recharging"
     },
     "charge_fail": {
-        "category": "master",
         "sounds": [
             "tardis:charge_fail"
         ],
